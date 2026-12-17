@@ -18,11 +18,11 @@ hl.config({
 
   decoration = {
 
-    rounding = 21,
-    rounding_power = 13,
+    rounding = 20,
+    rounding_power = 4.0,
 
-    active_opacity = 0.90,
-    inactive_opacity = 0.80,
+    active_opacity = 0.85,
+    inactive_opacity = 0.75,
     blur = {
       enabled = false,
     },
@@ -50,7 +50,7 @@ hl.config({
   },
 
   misc = {
-    disable_hyprland_logo = false,
+    disable_hyprland_logo = true,
   },
 })
 

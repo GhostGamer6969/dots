@@ -50,7 +50,7 @@
         "format-icons": {
         "default": ["", "", ""]
         }
-    },
+   },
 
     "modules-left": [
         "hyprland/workspaces",

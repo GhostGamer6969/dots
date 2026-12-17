@@ -1,0 +1,7 @@
+@define-color text            {foreground};
+@define-color background      {background};
+@define-color background-alt  {background};
+@define-color background-sec  {background};
+@define-color selected        {color4};
+@define-color hover           {color5};
+@define-color urgent          {color9};

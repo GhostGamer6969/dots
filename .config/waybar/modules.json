@@ -64,7 +64,8 @@
   // Clock
   "clock": {
     "format": "{:%A %H:%M}",
-    "tooltip": false
+    "tooltip": true,
+    "tooltip-format":"{:%h, %a}"
   },
 
   // CPU
@@ -169,7 +170,7 @@
 
   // Stars
   "custom/stars":{
-    "format": " {}",
+    "format": " {}",
     "return-type": "json",
     "exec": "~/.config/waybar/scripts/stars.sh",
     "interval": 600,

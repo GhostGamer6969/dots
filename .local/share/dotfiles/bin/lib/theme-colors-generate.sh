@@ -175,6 +175,7 @@ generate_colors_from_wallpaper() {
     process_template "$TEMPLATES_DIR/ghostty.conf" "$OUTPUT_DIR/ghostty.conf"
     process_template "$TEMPLATES_DIR/btop.theme" "$OUTPUT_DIR/btop.theme"
     process_template "$TEMPLATES_DIR/swayosd.css" "$OUTPUT_DIR/swayosd.css"
+    process_template "$TEMPLATES_DIR/swaync.css" "$OUTPUT_DIR/swaync.css"
     process_template "$TEMPLATES_DIR/walker.css" "$OUTPUT_DIR/walker.css"
     process_template "$TEMPLATES_DIR/hyprlock.conf" "$OUTPUT_DIR/hyprlock.conf"
     process_template "$TEMPLATES_DIR/gtk.css" "$OUTPUT_DIR/gtk.css"

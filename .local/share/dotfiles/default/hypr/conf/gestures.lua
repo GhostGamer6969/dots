@@ -11,3 +11,11 @@ hl.gesture({
         hl.exec_cmd("walker")
     end,
 })
+
+hl.gesture({
+    fingers = 3,
+    direction = "down",
+    action = function()
+        hl.exec_cmd("sh -c ' hyprshot -m output -m active --clipboard-only '")
+    end,
+})
