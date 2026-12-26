@@ -12,10 +12,11 @@ hl.bind(mainMod .. " + E", hl.dsp.exec_cmd("uwsm app -- nautilus --new-window"))
 hl.bind(mainMod .. " + O", hl.dsp.exec_cmd("uwsm app -- obs"))                                          -- Launch obs
 -- hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("/home/ghostgamer/Scripts/stream"))                       -- Launch spotify
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd(scripts .. "/rmpc.sh"))                                     -- Launch rmpc
-hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(scripts .. "/vesktop.sh"))                                  -- Launch discord
+hl.bind(mainMod .. " + D", hl.dsp.exec_cmd(scripts .. "/open discord"))                                  -- Launch discord
 hl.bind(mainMod .. " + SHIFT + O", hl.dsp.exec_cmd(scripts .. "/obsidian.sh"))                         -- Launch obsidian
 hl.bind(mainMod .. " + SHIFT + L", hl.dsp.exec_cmd("uwsm app -- localsend"))                            -- Launch localsend
 hl.bind(mainMod .. " + SHIFT + R", hl.dsp.exec_cmd("~/.config/waybar/scripts/reload.sh"))              -- Reload waybar and swaync
+hl.bind(mainMod .. " + SHIFT + T", hl.dsp.exec_cmd("thunderbird"))              -- Reload waybar and swaync
 hl.bind("CTRL + SHIFT + Escape", hl.dsp.exec_cmd("ghostty --class=local.floating_wide -e btop"))       -- Launches btop
 
 -- Windows
@@ -24,8 +25,7 @@ hl.bind(mainMod .. " + SHIFT + W", hl.dsp.exec_cmd("hyprctl activewindow | grep 
 hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = 0 }))                                     -- Set active window to fullscreen
 hl.bind(mainMod .. " + M", hl.dsp.window.fullscreen({ mode = 1 }))                                     -- Maximize Window
 hl.bind(mainMod .. " + T", hl.dsp.window.float({ action = "toggle" }))                                 -- Toggle active windows into floating mode
--- hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))                                             -- Toggle split
-hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))                                                -- Toggle split
+hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit"))                                             -- Toggle splitlaptop
 hl.bind(mainMod .. " + left", hl.dsp.focus({ direction = "l" }))                                       -- Move focus left
 hl.bind(mainMod .. " + right", hl.dsp.focus({ direction = "r" }))                                      -- Move focus right
 hl.bind(mainMod .. " + up", hl.dsp.focus({ direction = "u" }))                                         -- Move focus up

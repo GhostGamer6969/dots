@@ -7,6 +7,7 @@
 
     "hyprland/workspaces": {
          "disable-scroll": true,
+         "all-outputs": false,
          "sort-by-name": true,
          "format": " {icon} ",
          "format-icons": {

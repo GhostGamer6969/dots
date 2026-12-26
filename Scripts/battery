@@ -1,0 +1,29 @@
+#!/bin/sh
+
+BAT="/sys/class/power_supply/BAT0"
+
+capacity=$(cat "$BAT/capacity")
+status=$(cat "$BAT/status")
+
+case "$status" in
+    Charging|Full)
+        icon="󰂄"
+        ;;
+    *)
+        case "$capacity" in
+            100) icon="󰁹" ;;
+            90|9[0-9]) icon="󰂂" ;;
+            80|8[0-9]) icon="󰂁" ;;
+            70|7[0-9]) icon="󰂀" ;;
+            60|6[0-9]) icon="󰁿" ;;
+            50|5[0-9]) icon="󰁾" ;;
+            40|4[0-9]) icon="󰁽" ;;
+            30|3[0-9]) icon="󰁼" ;;
+            20|2[0-9]) icon="󰁻" ;;
+            10|1[0-9]) icon="󰁺" ;;
+            *)          icon="󰂎" ;;
+        esac
+        ;;
+esac
+
+printf '%s %s%%\n' "$icon" "$capacity"

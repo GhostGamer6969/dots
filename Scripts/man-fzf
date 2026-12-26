@@ -1,0 +1,16 @@
+#!/usr/bin/env bash
+
+target=$(
+    man -k . |
+    fzf --reverse \
+        --prompt="man ❯ " \
+        --preview='man -P cat {2} {1} 2>/dev/null | col -bx' \
+        --preview-window="right:60%:wrap"
+) || exit 0
+
+read -r name section _ <<< "$target"
+
+section=${section#\(}
+section=${section%\)}
+
+nvim -c "Man $section $name" -c "only"

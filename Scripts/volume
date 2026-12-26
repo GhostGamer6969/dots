@@ -1,0 +1,4 @@
+#!/bin/bash
+
+#volume
+wpctl get-volume @DEFAULT_AUDIO_SINK@ | cut -d' ' -f2 | awk '{printf "%.0f\n", $1 * 100}'

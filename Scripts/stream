@@ -1,0 +1,5 @@
+#!/bin/env bash
+
+if ! hyprctl clients -j | jq -r '.[].class' | grep -qi "mpv"; then
+  hyprctl dispatch exec "[workspace 3 silent] mpv --player-operation-mode=pseudo-gui -- http://100.85.228.103:8700 & disown"
+fi

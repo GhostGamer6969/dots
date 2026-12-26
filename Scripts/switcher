@@ -1,0 +1,14 @@
+#!/usr/bin/env bash
+
+[ -z "$TMUX" ] && exit 1
+
+session=$(tmux display-message -p '#S')
+
+target=$(
+tmux list-windows -t "$session" -F "#{window_index}: #{window_name} (#{pane_current_command})" |
+fzf --reverse --prompt="[$session] windows ❯ "
+) || exit 0
+
+index=${target%%:*}
+
+tmux select-window -t "$session:$index"

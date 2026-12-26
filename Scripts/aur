@@ -1,0 +1,11 @@
+#!/bin/bash
+SEARCH="$1"
+if [[ -z "$SEARCH" ]]; then
+  read -p "Search: " SEARCH
+fi
+
+curl -s "https://aur.archlinux.org/rpc/v5/search/$SEARCH" |
+  jq -r ".results[] | [.Name] | @tsv" |
+  fzf |
+  xargs -I{} yay -Sy {} --needed
+
